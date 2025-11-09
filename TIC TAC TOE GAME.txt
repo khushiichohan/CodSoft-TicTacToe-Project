@@ -1,0 +1,61 @@
+TIC TAC TOE GAME - CODSOFT INTERNSHIP PROJECT 2
+---------------------------------------------
+
+NAME : Khushi  
+ROLL NO : 238022  
+COURSE : B.Tech (AI & DS)  
+YEAR : 2025
+
+PROJECT TITLE:
+Tic Tac Toe Game in C++
+
+PROJECT DESCRIPTION:
+Tic Tac Toe is a two player strategy game played on a 3x3 grid.
+Player X and Player O take turns marking the grid. The first player
+to align three of their symbols horizontally, vertically, or diagonally
+wins the game. If the grid fills completely without any winning
+combination, the match is declared a draw.
+
+FEATURES:
+- Clean and simple console interface.
+- Players enter their names.
+- Board updates after every move.
+- Automatic check for Win / Draw.
+- Easy to play and understand.
+
+BOARD LAYOUT:
+
+             1 | 2 | 3
+            ---+---+---
+             4 | 5 | 6
+            ---+---+---
+             7 | 8 | 9
+
+GAME RULES:
+1. Player X always starts the game.
+2. Enter positions only between 1 and 9.
+3. A position once taken cannot be overwritten.
+4. Three same symbols in a line → WIN.
+5. If board is full and no one wins → DRAW.
+
+CONCEPTS USED:
+- Functions
+- Arrays
+- Loops
+- Conditional logic
+- User input handling
+
+HOW TO RUN:
+1. Open code in Dev C++ / CodeBlocks / VS Code.
+2. Compile and Run.
+3. Enter player names.
+4. Play using position numbers.
+
+CONCLUSION:
+This project helped in understanding game logic implementation,
+condition checking, and improving C++ programming fundamentals.
+
+----------------------------------
+Project Developed by: Khushi (238022)
+For CODSOFT Internship Program
+----------------------------------
